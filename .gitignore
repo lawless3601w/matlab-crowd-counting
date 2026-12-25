@@ -1,0 +1,11 @@
+# MATLAB temporary & workspace files
+matlab.mat
+*.asv
+*.autosave
+*.mex*
+*.slxc
+
+# OS / Editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
